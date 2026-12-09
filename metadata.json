@@ -1,0 +1,6 @@
+{
+  "name": "Fun Rush",
+  "description": "Colorful 3D multiplayer obstacle racing game with 15 obstacle courses, 30 original characters, offline practice, and online rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
